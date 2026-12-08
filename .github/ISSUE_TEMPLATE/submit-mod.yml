@@ -1,0 +1,37 @@
+name: 投稿 MOD
+description: 提交一个新的模组或新版本
+title: '[MOD] '
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 模组名称和版本
+      placeholder: Example Mod 1.2.0
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 功能、兼容游戏版本与依赖
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 源码地址和许可证
+    validations:
+      required: true
+  - type: input
+    id: release
+    attributes:
+      label: GitHub Release 或 ZIP 链接
+      description: ZIP 的根目录只放一个 BepInEx 插件 DLL。
+    validations:
+      required: true
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: 发布权限
+      options:
+        - label: 我有权提交此模组及其包含的资源。
+          required: true
