@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "mods": [
+    {
+      "id": "ifz-building-limits",
+      "title": "建筑限制补丁",
+      "description": "可独立解除自建建筑面积上限和放宽房屋分割限制。",
+      "version": "1.0.0",
+      "folder": "IFZBuildingLimits",
+      "file": "IFZBuildingLimits.dll",
+      "author": "lkhr1722253349-maker",
+      "gameVersion": "Unity 6000.0.26 的 IFZ Windows Mono 版",
+      "loader": "BepInEx 5",
+      "dependencies": [],
+      "license": "NOASSERTION",
+      "sourceUrl": "https://github.com/lkhr1722253349-maker/IFZ-ModPanel/blob/main/BuildingLimits.cs",
+      "downloadUrl": "https://github.com/lkhr1722253349-maker/IFZ-Mod-Repository/releases/download/starter-1/ifz-building-limits-1.0.0.zip",
+      "sha256": "805cc775a714fa2a18f95864daa1184a3c914f172c821af5970a74d4d3ad9607",
+      "dllSha256": "e7058a926ce066e4cd34d7600ce14214a1b7639929d89a4f0cce3b81906b2e6c"
+    },
+    {
+      "id": "ifz-flat-terrain",
+      "title": "关闭地形高低起伏",
+      "description": "生成地图时使用平地分支。建议先用新档验证。",
+      "version": "1.0.0",
+      "folder": "IFZFlatTerrain",
+      "file": "IFZFlatTerrain.dll",
+      "author": "lkhr1722253349-maker",
+      "gameVersion": "Unity 6000.0.26 的 IFZ Windows Mono 版",
+      "loader": "BepInEx 5",
+      "dependencies": [],
+      "license": "NOASSERTION",
+      "sourceUrl": "https://github.com/lkhr1722253349-maker/IFZ-ModPanel/blob/main/FlatTerrain.cs",
+      "downloadUrl": "https://github.com/lkhr1722253349-maker/IFZ-Mod-Repository/releases/download/starter-1/ifz-flat-terrain-1.0.0.zip",
+      "sha256": "df78c1ce03142feeac334da4db64e960df887dce5589136e1c3611cb808370db",
+      "dllSha256": "042e676591636e05e07fa1131f88ee988d829ad6d94b613098b2676720ef95b6"
+    }
+  ]
+}
+
