@@ -1,31 +1,60 @@
 name: 投稿 MOD
-description: 提交一个新的模组或新版本
+description: 提交后自动检查并发布到 IFZ Mod Hub
 title: '[MOD] '
 body:
+  - type: markdown
+    attributes:
+      value: 发布到你自己的公开 GitHub 仓库。ZIP 根目录只放一个 BepInEx 插件 DLL；通过自动检查后直接上架。
+  - type: input
+    id: slug
+    attributes:
+      label: 模组 ID
+      placeholder: example-mod
+      description: 使用小写字母、数字和短横线。后续更新请沿用首次投稿的 ID。
+    validations:
+      required: true
   - type: input
     id: name
     attributes:
-      label: 模组名称和版本
-      placeholder: Example Mod 1.2.0
+      label: 模组名称
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 版本
+      placeholder: 1.0.0
     validations:
       required: true
   - type: textarea
-    id: details
+    id: description
     attributes:
-      label: 功能、兼容游戏版本与依赖
+      label: 简介
     validations:
       required: true
   - type: input
-    id: source
+    id: compatibility
     attributes:
-      label: 源码地址和许可证
+      label: 兼容的游戏版本
     validations:
       required: true
+  - type: input
+    id: license
+    attributes:
+      label: 许可证
+      placeholder: MIT
+    validations:
+      required: true
+  - type: input
+    id: dependencies
+    attributes:
+      label: 依赖
+      description: 使用目录中的完整模组 ID，以英文逗号分隔。没有依赖可以留空。
   - type: input
     id: release
     attributes:
-      label: GitHub Release 或 ZIP 链接
-      description: ZIP 的根目录只放一个 BepInEx 插件 DLL。
+      label: Release ZIP
+      placeholder: https://github.com/your-name/your-repo/releases/download/v1.0.0/example.zip
     validations:
       required: true
   - type: checkboxes
@@ -33,5 +62,5 @@ body:
     attributes:
       label: 发布权限
       options:
-        - label: 我有权提交此模组及其包含的资源。
+        - label: 我有权发布此 ZIP 中的内容。
           required: true
