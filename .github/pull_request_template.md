@@ -1,9 +1,5 @@
-## 模组与版本
+## 仓库修改说明
 
-## 源码、许可证与 Release ZIP
+### 验证方式
 
-## 兼容游戏版本与依赖
-
-- [ ] ZIP 根目录仅包含单个 DLL。
-- [ ] 已填写 ZIP 和 DLL 的 SHA-256。
-- [ ] 我有权发布其中的代码和资源。
+投稿和发布新版请使用 [MOD 投稿表单](https://github.com/lkhr1722253349-maker/IFZ-Mod-Repository/issues/new?template=submit-mod.yml)。自动投稿会直接更新目录。
