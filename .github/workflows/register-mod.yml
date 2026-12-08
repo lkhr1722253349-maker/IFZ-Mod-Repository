@@ -1,0 +1,23 @@
+name: Publish submitted mod
+on:
+  issues:
+    types: [opened, edited, reopened]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: mod-submission-${{ github.event.issue.number }}
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: startsWith(github.event.issue.title, '[MOD]') && github.event.issue.state == 'open'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Validate and register release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/register_mod.py
