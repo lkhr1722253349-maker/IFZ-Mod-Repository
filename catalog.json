@@ -16,7 +16,8 @@
       "sourceUrl": "https://github.com/lkhr1722253349-maker/IFZ-ModPanel/blob/main/BuildingLimits.cs",
       "downloadUrl": "https://github.com/lkhr1722253349-maker/IFZ-Mod-Repository/releases/download/starter-1/ifz-building-limits-1.0.0.zip",
       "sha256": "805cc775a714fa2a18f95864daa1184a3c914f172c821af5970a74d4d3ad9607",
-      "dllSha256": "e7058a926ce066e4cd34d7600ce14214a1b7639929d89a4f0cce3b81906b2e6c"
+      "dllSha256": "e7058a926ce066e4cd34d7600ce14214a1b7639929d89a4f0cce3b81906b2e6c",
+      "submissionUrl": "https://github.com/lkhr1722253349-maker/IFZ-Mod-Repository/issues/1"
     },
     {
       "id": "ifz-flat-terrain",
@@ -37,4 +38,3 @@
     }
   ]
 }
-
