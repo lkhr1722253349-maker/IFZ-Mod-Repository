@@ -4,8 +4,8 @@
     {
       "id": "ifz-building-limits",
       "title": "建筑限制补丁",
-      "description": "可独立解除自建建筑面积上限和放宽房屋分割限制。",
-      "version": "1.0.0",
+      "description": "解除自建建筑面积与分割限制、120 米高度上限，并恢复新开局更多设置的地形起伏开关（默认关闭）。",
+      "version": "1.2.0",
       "folder": "IFZBuildingLimits",
       "file": "IFZBuildingLimits.dll",
       "author": "lkhr1722253349-maker",
@@ -14,9 +14,9 @@
       "dependencies": [],
       "license": "NOASSERTION",
       "sourceUrl": "https://github.com/lkhr1722253349-maker/IFZ-ModPanel/blob/main/BuildingLimits.cs",
-      "downloadUrl": "https://github.com/lkhr1722253349-maker/IFZ-Mod-Repository/releases/download/starter-1/ifz-building-limits-1.0.0.zip",
-      "sha256": "805cc775a714fa2a18f95864daa1184a3c914f172c821af5970a74d4d3ad9607",
-      "dllSha256": "e7058a926ce066e4cd34d7600ce14214a1b7639929d89a4f0cce3b81906b2e6c",
+      "downloadUrl": "https://github.com/lkhr1722253349-maker/IFZ-Mod-Repository/releases/download/untagged-f65d2ddcccad80996e03/ifz-building-limits-1.2.0.zip",
+      "sha256": "77c16d66fba191125999df9d8653d4260cd9137bf23ca262582b13472d0d9282",
+      "dllSha256": "a6b94c8e89dc504b8c04c8b5007726884fa96a9b8da7d840b1be5fbaea18db89",
       "submissionUrl": "https://github.com/lkhr1722253349-maker/IFZ-Mod-Repository/issues/1"
     },
     {
